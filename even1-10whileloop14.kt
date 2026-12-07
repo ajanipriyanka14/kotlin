@@ -1,0 +1,13 @@
+fun main() {
+    var i = 1
+    var sum = 0
+
+    while (i <= 10) {
+        if (i % 2 == 0) {
+            sum = sum + i
+        }
+        i++
+    }
+
+    println("Sum of Even Numbers = $sum")
+}
